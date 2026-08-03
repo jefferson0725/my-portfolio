@@ -1,0 +1,56 @@
+{
+  "nav": {
+    "about": "About",
+    "projects": "Projects",
+    "experience": "Experience",
+    "contact": "Contact"
+  },
+  "hero": {
+    "greeting": "Hi, I'm",
+    "role": "Full-Stack Developer",
+    "tagline": "Building digital experiences with clean code and passion.",
+    "cta_projects": "View projects",
+    "cta_contact": "Contact me",
+    "terminal_whoami": "full-stack developer & code enthusiast",
+    "terminal_location": "Barranquilla, Colombia 🇨🇴",
+    "terminal_status": "Available for freelance projects"
+  },
+  "about": {
+    "title": "About me",
+    "subtitle": "// a little about who I am",
+    "skills_title": "Tech stack"
+  },
+  "projects": {
+    "title": "Projects",
+    "subtitle": "// things I've built",
+    "demo": "Demo",
+    "repo": "Code",
+    "no_projects": "Coming soon..."
+  },
+  "experience": {
+    "title": "Experience",
+    "subtitle": "// professional journey",
+    "present": "Present"
+  },
+  "contact": {
+    "title": "Contact",
+    "subtitle": "// let's talk",
+    "description": "Have a project in mind or just want to chat? Write to me.",
+    "name": "Name",
+    "email": "Email",
+    "message": "Message",
+    "name_placeholder": "Your name",
+    "email_placeholder": "you@email.com",
+    "message_placeholder": "Tell me about your project...",
+    "send": "Send message",
+    "sending": "Sending...",
+    "success": "Message sent! I'll get back to you soon.",
+    "error": "Something went wrong. Try again or write to me directly.",
+    "or": "or find me on"
+  },
+  "footer": {
+    "built_with": "Built with",
+    "and": "and",
+    "rights": "All rights reserved."
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "nav": {
+    "about": "Sobre mí",
+    "projects": "Proyectos",
+    "experience": "Experiencia",
+    "contact": "Contacto"
+  },
+  "hero": {
+    "greeting": "Hola, soy",
+    "role": "Desarrollador Full-Stack",
+    "tagline": "Construyendo experiencias digitales con código limpio y pasión.",
+    "cta_projects": "Ver proyectos",
+    "cta_contact": "Contáctame",
+    "terminal_whoami": "full-stack developer & apasionado del código",
+    "terminal_location": "Barranquilla, Colombia 🇨🇴",
+    "terminal_status": "Disponible para proyectos freelance"
+  },
+  "about": {
+    "title": "Sobre mí",
+    "subtitle": "// un poco sobre quién soy",
+    "skills_title": "Stack técnico"
+  },
+  "projects": {
+    "title": "Proyectos",
+    "subtitle": "// cosas que he construido",
+    "demo": "Demo",
+    "repo": "Código",
+    "no_projects": "Próximamente..."
+  },
+  "experience": {
+    "title": "Experiencia",
+    "subtitle": "// recorrido profesional",
+    "present": "Presente"
+  },
+  "contact": {
+    "title": "Contacto",
+    "subtitle": "// hablemos",
+    "description": "¿Tienes un proyecto en mente o simplemente quieres charlar? Escríbeme.",
+    "name": "Nombre",
+    "email": "Correo electrónico",
+    "message": "Mensaje",
+    "name_placeholder": "Tu nombre",
+    "email_placeholder": "tu@email.com",
+    "message_placeholder": "Cuéntame sobre tu proyecto...",
+    "send": "Enviar mensaje",
+    "sending": "Enviando...",
+    "success": "¡Mensaje enviado! Te responderé pronto.",
+    "error": "Algo salió mal. Intenta de nuevo o escríbeme directamente.",
+    "or": "o encuéntrame en"
+  },
+  "footer": {
+    "built_with": "Construido con",
+    "and": "y",
+    "rights": "Todos los derechos reservados."
+  }
+}
