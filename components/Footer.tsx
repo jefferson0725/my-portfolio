@@ -9,7 +9,7 @@ export default function Footer() {
 
   return (
     <footer
-      className="border-t py-10 mt-20"
+      className="border-t py-10"
       style={{
         background: "var(--bg-secondary)",
         borderColor: "var(--border)",

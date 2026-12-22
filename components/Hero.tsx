@@ -64,7 +64,7 @@ export default function Hero() {
   return (
     <section
       id="hero"
-      className="min-h-screen flex flex-col justify-center relative px-4 sm:px-6 pt-24"
+      className="min-h-screen flex flex-col justify-center relative px-4 sm:px-6 pt-16 md:pt-8"
       style={{ background: "var(--bg-primary)" }}
     >
       {/* Background grid */}
